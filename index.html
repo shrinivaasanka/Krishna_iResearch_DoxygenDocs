@@ -129,7 +129,7 @@ latest commit on the date of release (inferred from
 &lt;year&gt;#&lt;month&gt;#&lt;day&gt;) has to be construed as the
 latest source release. Periodicity of source code releases is not
 constant and depends on importance of commits. Latest NeuronRain
-Research, Green and Antariksh version is 2026#11#5.</p>
+Research, Green and Antariksh version is 2026#12#5.</p>
 <h2
 id="neuronrain-ai---some-apps-in-neuronrain-repositories-that-might-work-standalone">1544.
 NeuronRain AI - some apps in NeuronRain repositories that might work
@@ -2201,7 +2201,16 @@ upperbounded by 20 and any two such binary string configurations x and y
 are correlated (or every bit of x is flipped by noise to y) placing an
 upperlimit on probability of per bit flip (naive noise probability
 bound: &lt; 1/20) - <a
-href="https://booleanzoo.weizmann.ac.il/index.php/Noise_sensitivity">https://booleanzoo.weizmann.ac.il/index.php/Noise_sensitivity</a>.</li>
+href="https://booleanzoo.weizmann.ac.il/index.php/Noise_sensitivity">https://booleanzoo.weizmann.ac.il/index.php/Noise_sensitivity</a>.
+VoterSAT could be modelled as a label cover problem over a graph
+(studied in Unique Games Conjecture) too wherein edges correspond to
+first order implication "if" predicates satisfied by set of colored
+label pairs (models) - In other words, Voter solves a "decision graph"
+problem as opposed to "decision tree" and there could be mutual
+conflicts in Voter decision making (as voter traverses the graph and
+tries to satisfy successive predicate edges of it) that prevent a label
+cover from being perfect (termed maximum cover instead of perfect cover)
+i.e Voter satisfies only some of the predicates in decision making.</li>
 </ol>
 <dl>
 <dt>10. Majority Versus Non-Majority Social Choice comparison arises
@@ -3372,11 +3381,13 @@ synthesis by directly filling PoS slots of grammar tree inorder
 traversed templates without resorting to textgraph randomwalks which
 enumerates all possible Chomsky English sentences, a set of exponential
 size, and meaningful sentences form an infinitesimal subset of Chomsky
-sentences. Datasources for Medical knowledge graphs (TDC, PrimeKG) have
-been integrated into Formal LLM which could be an AI assistant for
-medical diagnosis and drug discovery through drug-disease link
-prediction algorithms (in most cases link might be missing and has to be
-heuristically predicted - NetworkX graph link prediction algorithms - <a
+sentences. Datasources for Medical and Mathematics knowledge graphs
+(TDC, PrimeKG, MathLib 4) have been integrated into Formal LLM which
+could be an AI assistant for medical diagnosis and drug discovery
+through drug-disease link prediction algorithms and theorem discovery
+through link prediction on lean formalized mathematics theorem-proof
+graphs (in most cases link might be missing and has to be heuristically
+predicted - NetworkX graph link prediction algorithms - <a
 href="https://networkx.org/documentation/stable/reference/algorithms/link_prediction.html">https://networkx.org/documentation/stable/reference/algorithms/link_prediction.html</a>
 - [Soundararajan-Hopcroft] link prediction - <a
 href="https://networkx.org/documentation/stable/reference/algorithms/generated/networkx.algorithms.link_prediction.cn_soundarajan_hopcroft.html">https://networkx.org/documentation/stable/reference/algorithms/generated/networkx.algorithms.link_prediction.cn_soundarajan_hopcroft.html</a>).
